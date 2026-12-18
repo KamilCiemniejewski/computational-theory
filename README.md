@@ -41,3 +41,5 @@ The required Python packages are listed in `requirements.txt`.
 - [NumPy documentation: numpy.frombuffer](https://numpy.org/doc/stable/reference/generated/numpy.frombuffer.html): used to interpret message blocks as 32-bit unsigned integers in big-endian byte order.
 - [NumPy documentation: numpy.zeros](https://numpy.org/doc/stable/reference/generated/numpy.zeros.html): used to initialise the 64-word message schedule array.
 - [NumPy documentation: numpy.array_equal](https://numpy.org/doc/stable/reference/generated/numpy.array_equal.html): used to compare calculated values with expected values during testing.
+- [Python documentation: hashlib](https://docs.python.org/3/library/hashlib.html): used to verify the results of the completed SHA-256 implementation.
+- [Python documentation: Format Specification Mini-Language](https://docs.python.org/3/library/string.html#format-specification-mini-language): explains the hexadecimal formatting used to produce the final 64-character digest.
